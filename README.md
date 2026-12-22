@@ -26,7 +26,8 @@ For usage as a library, please refer to the [godoc](https://pkg.go.dev/github.co
   * 1.5. [FreeBSD](#freebsd)
   * 1.6. [Scoop (Windows)](#scoop)
   * 1.7. [Nix](#nix)
-  * 1.8. [Cgo free](#cgo-free)
+  * 1.8. [OpenBSD](#openbsd)
+  * 1.9. [Cgo free](#cgo-free)
 * 2. [Docker](#docker)
   * 2.1. [Docker pull](#docker-pull)
   * 2.2. [image build](#image-build)
@@ -141,7 +142,15 @@ With Nix's `nix-command` and `flakes` features enabled, install trdsql from Nixp
 nix profile install nixpkgs#trdsql
 ```
 
-###  1.8. <a name='cgo-free'></a>Cgo free
+###  1.8. <a name='openbsd'></a>OpenBSD
+
+On OpenBSD releases and architectures where the package is available, install as root:
+
+```console
+pkg_add trdsql
+```
+
+###  1.9. <a name='cgo-free'></a>Cgo free
 
 Typically, [go-sqlite3](https://github.com/mattn/go-sqlite3) is used for building.
 However, if you're building with `CGO_ENABLED=0`, consider using [sqlite](https://gitlab.com/cznic/sqlite) instead.
